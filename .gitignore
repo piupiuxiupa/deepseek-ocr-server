@@ -1,0 +1,9 @@
+**__pycache__
+.venv/
+.idea/
+logs/
+test/
+data_bak/
+src/common/.prod_env
+/uv.lock
+.vscode/

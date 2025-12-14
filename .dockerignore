@@ -1,0 +1,3 @@
+.gitignore
+.uv.lock
+__pycache__/
